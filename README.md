@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/images/forever-trails.png" alt="Forever Trails logo" width="192" />
+</p>
+
 # Forever Trails
 
 **Every adventure leaves a trace.**
